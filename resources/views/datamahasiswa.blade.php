@@ -4,7 +4,12 @@
     <div class="container mt-4 mb-4">
         <h3 class="text-center mb-4">Data Mahasiswa</h3>
     </div>
-    <button type="button" class="btn-solid theme-success mb-3">Tambah</button>
+    <a href="/tambahmahasiswa" type="button" class="btn-solid theme-success mb-3">Tambah</a>
+    @if (session('success'))
+        <div class="alert theme-success" role="alert">
+            <p>{{session('success')}}</p>
+        </div>
+    @endif
     <div class="border rounded overflow-hidden">
     <table class="table table-striped mb-0">
             <thead>
